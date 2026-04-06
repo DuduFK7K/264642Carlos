@@ -1,0 +1,11 @@
+<h1>Bem-vindo à loja</h1>
+
+<div *ngIf="showBanner" class="banner">
+  🔥 SUPER PROMOÇÃO 🔥
+  <br>
+  Descontos de até 50%
+</div>
+
+<button (click)="toggleBanner()">
+  Mostrar / Ocultar Banner
+</button>

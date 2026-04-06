@@ -1,0 +1,23 @@
+.sobre-box{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+  max-width:600px;
+}
+
+.botao-voltar{
+  display:inline-block;
+  margin-top:20px;
+  background:#9b1515;
+  color:white;
+  padding:10px 18px;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.2s;
+}
+
+.botao-voltar:hover{
+  background:#8a0606;
+}

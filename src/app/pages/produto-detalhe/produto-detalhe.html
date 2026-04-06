@@ -1,0 +1,34 @@
+<h1>Detalhes do Produto</h1>
+
+<div *ngIf="produto" class="card-detalhe">
+
+  <h2>{{produto.nome}}</h2>
+
+  <p>{{produto.descricao}}</p>
+
+  <p>
+    Preço:
+    <strong>
+      R$ {{produto.preco}}
+    </strong>
+  </p>
+
+  <p class="status">
+
+    Status:
+
+    <span *ngIf="produto.emEstoque" class="estoque">
+      Em estoque
+    </span>
+
+    <span *ngIf="!produto.emEstoque" class="sem-estoque">
+      Fora de estoque
+    </span>
+
+  </p>
+
+</div>
+
+<a routerLink="/home" class="botao-voltar">
+  ⬅ Voltar ao Home
+</a>

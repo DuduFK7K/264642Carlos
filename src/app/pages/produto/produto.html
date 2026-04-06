@@ -1,0 +1,31 @@
+<h1>Produtos</h1>
+
+<div *ngIf="produtos.length == 0">
+  Nenhum produto disponível no momento
+</div>
+
+<div class="grid">
+
+  <div *ngFor="let p of produtos" class="card">
+
+    <h2>{{p.nome}}</h2>
+
+    <p>{{p.descricao}}</p>
+
+    <p class="preco">
+      R$ {{p.preco}}
+    </p>
+
+    <button (click)="comprar(p.id)" [disabled]="!p.emEstoque" [ngClass]="{'sem-estoque': !p.emEstoque}">
+
+      {{p.emEstoque ? 'Comprar' : 'Indisponível'}}
+
+    </button>
+
+  </div>
+
+</div>
+
+<a routerLink="/home" class="botao-voltar">
+  ⬅ Voltar ao Home
+</a>

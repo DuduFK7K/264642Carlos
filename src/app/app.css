@@ -1,0 +1,19 @@
+nav{
+  background:linear-gradient(90deg,#0f172a,#1e293b);
+  padding:18px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin-right:20px;
+  font-weight:600;
+  padding:8px 14px;
+  border-radius:6px;
+  transition:0.2s;
+}
+
+nav a:hover{
+  background:#334155;
+}
